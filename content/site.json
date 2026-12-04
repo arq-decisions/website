@@ -16,7 +16,7 @@
   ],
   "pages": {
     "home": {
-      "title": "Strategische Vorausschau mit Crowd und KI | arq decisions",
+      "title": "arq decisions | Wissen, was kommt",
       "description": "Wir übersetzen strategische Themen in überprüfbare Prognosefragen. Ihre Fachleute und eine KI schätzen sie ein. So sehen Sie früher, was sich abzeichnet."
     },
     "privacy": {
@@ -32,11 +32,11 @@
       "description": "Drei Workshops und eine KI-Analyse: Aus den Sichten Ihrer Runde entstehen Zukunftsszenarien, Prognosefragen und Ihr Zukunftsatlas. In zwei Wochen."
     },
     "radar": {
-      "title": "Radar: laufende Prognosen mit Crowd und KI | arq decisions",
+      "title": "Radar: kontinuierliche Prognosen mit Crowd und KI | arq decisions",
       "description": "Ihre eigene Instanz auf der Prognoseplattform: Menschen aus Ihrer Organisation und eine KI schätzen Ihre Zukunftsfragen fortlaufend ein."
     },
     "fallbeispiele": {
-      "title": "Fallbeispiele strategischer Vorausschau | arq decisions",
+      "title": "Fallbeispiele: Prognosen mit Crowd und KI | arq decisions",
       "description": "Sechs Fälle aus Kammer, Verbänden, Verwaltung, Verlag und Industrie: wie Organisationen Zukunftsfragen mit Fachleuten und KI beantworten.",
       "crumb": "Fallbeispiele"
     },

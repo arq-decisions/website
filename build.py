@@ -493,7 +493,7 @@ def head(title, desc, canonical, noindex=False, extra=""):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#135b49">
 <link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" href="favicon.png" type="image/png">
+<link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="static/img/apple-touch-icon.png">
 <link rel="preload" href="static/fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="static/fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin>

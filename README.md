@@ -21,6 +21,7 @@ leiten weiter.
 | `static/` | CSS, JavaScript, Schriften, Bilder |
 | `build.py` | baut die Seiten nach `docs/` |
 | `tools/hero_art.py` | erzeugt die Hero-Grafik (Prognosepfade) `static/img/hero_prognosepfade_v9.svg`: verzweigte, gestrichelte Pfade mit Fragen an den Knoten, in der Bildsprache der Piktogramme |
+| `tools/favicon.py` | erzeugt die Favicons (weiße Bildmarke auf grünem Kreis) aus `tools/arq_logo_klein.png`: `static/favicon.ico`, `static/favicon.png`, `static/img/apple-touch-icon.png` |
 | `docs/` | fertige Seite, die GitHub Pages ausliefert |
 
 ## Ändern und veröffentlichen
