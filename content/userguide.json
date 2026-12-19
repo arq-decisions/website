@@ -1,0 +1,508 @@
+{
+ "ueberschrift": "Die Plattform in sechs kurzen Videos",
+ "videos": [
+  {
+   "datei": "userguide-1-anmelden",
+   "titel": "Anmelden und Profil einrichten",
+   "text": "So kommen Sie auf die Plattform und legen fest, was die anderen von Ihnen sehen.",
+   "sekunden": 98,
+   "untertitel": [
+    [
+     8.4,
+     14.05,
+     "Sie bekommen eine Einladung per E-Mail. Der Link darin führt auf diese Seite."
+    ],
+    [
+     14.15,
+     18.73,
+     "Tragen Sie die E-Mail-Adresse ein, an die die Einladung ging."
+    ],
+    [
+     18.83,
+     24.55,
+     "Wählen Sie einen Benutzernamen. Die anderen Teilnehmer sehen nur diesen Namen."
+    ],
+    [
+     24.64,
+     28.96,
+     "Ihr vollständiger Name bleibt für die anderen unsichtbar."
+    ],
+    [
+     29.06,
+     36.64,
+     "Das Passwort braucht mindestens acht Zeichen, darunter eine Ziffer, einen Groß- und einen Kleinbuchstaben."
+    ],
+    [
+     36.74,
+     42.01,
+     "Stimmen Sie den Bedingungen zu und schließen Sie die Registrierung ab."
+    ],
+    [
+     42.53,
+     47.24,
+     "Danach melden Sie sich mit E-Mail-Adresse oder Benutzername an."
+    ],
+    [
+     47.34,
+     53.05,
+     "Passwort vergessen? Über diesen Link bekommen Sie einen Code per E-Mail."
+    ],
+    [
+     53.15,
+     56.49,
+     "Nach der Anmeldung sehen Sie Ihre Fragen."
+    ],
+    [
+     62.73,
+     66.51,
+     "Über den Kreis oben rechts öffnen Sie Ihr Profil."
+    ],
+    [
+     66.61,
+     70.31,
+     "Hier wechseln Sie zwischen Deutsch und Englisch."
+    ],
+    [
+     70.41,
+     75.39,
+     "Unter „Konto bearbeiten“ legen Sie fest, wie die anderen Sie sehen."
+    ],
+    [
+     75.49,
+     81.2,
+     "Der Anzeigename ersetzt den Benutzernamen. Sie können auch ein Bild hochladen."
+    ],
+    [
+     81.3,
+     86.27,
+     "Unter „Sicherheit“ ändern Sie Ihr Passwort und Ihre E-Mail-Adresse."
+    ],
+    [
+     86.37,
+     93.05,
+     "Unter „E-Mail-Einstellungen“ bestimmen Sie, wie oft Sie eine Übersicht per E-Mail bekommen."
+    ]
+   ]
+  },
+  {
+   "datei": "userguide-2-fragen-finden",
+   "titel": "Fragen finden und lesen",
+   "text": "Ihre Fragen stehen auf einer Seite. So finden Sie schnell die richtige.",
+   "sekunden": 95,
+   "untertitel": [
+    [
+     7.33,
+     10.98,
+     "Die Startseite zeigt alle Fragen Ihrer Gruppen."
+    ],
+    [
+     11.08,
+     15.93,
+     "Unter „Aktiv“ stehen die Fragen, die Sie schon beantwortet haben."
+    ],
+    [
+     16.03,
+     21.46,
+     "Unter „Verfügbar“ warten die Fragen, die Sie noch nicht beantwortet haben."
+    ],
+    [
+     21.56,
+     26.87,
+     "Jede Kachel zeigt den Stand der Frage. Hier haben 17 Personen geschätzt."
+    ],
+    [
+     26.97,
+     32.27,
+     "Das sind Ihre eigene Einschätzung und der Durchschnitt aller Teilnehmer."
+    ],
+    [
+     32.37,
+     37.48,
+     "Daneben sehen Sie, wie viele Kommentare und Änderungen es bisher gab."
+    ],
+    [
+     37.59,
+     40.84,
+     "Mit dem Stern merken Sie sich eine Frage."
+    ],
+    [
+     40.94,
+     45.28,
+     "Unter „Favorit“ finden Sie alle gemerkten Fragen wieder."
+    ],
+    [
+     51.87,
+     55.39,
+     "Oben wählen Sie ein Thema aus."
+    ],
+    [
+     55.49,
+     62.36,
+     "Der Filter sortiert die Fragen, zum Beispiel nach der lebhaftesten Diskussion."
+    ],
+    [
+     62.46,
+     66.03,
+     "Wer lieber eine Liste liest, schaltet hier um."
+    ],
+    [
+     66.13,
+     70.56,
+     "Die Suche findet Fragen über ein Wort aus dem Titel."
+    ],
+    [
+     77.23,
+     81.21,
+     "Auf der Seite der Frage steht unten die Information."
+    ],
+    [
+     81.31,
+     86.16,
+     "Sie sagt, wann die Antwort Ja lautet und wie der Stand heute ist."
+    ],
+    [
+     86.26,
+     90.41,
+     "Unter „Nützliche Links“ finden Sie Quellen zum Thema."
+    ]
+   ]
+  },
+  {
+   "datei": "userguide-3-einschaetzen",
+   "titel": "Einschätzung abgeben und ändern",
+   "text": "Sie sagen in Prozent, wie wahrscheinlich etwas ist, und begründen es in einem Satz.",
+   "sekunden": 123,
+   "untertitel": [
+    [
+     8.67,
+     14.52,
+     "Mit „Beantworten“ öffnen Sie eine Frage, zu der Sie noch nichts geschätzt haben."
+    ],
+    [
+     14.62,
+     18.12,
+     "Überlegen Sie: Wie wahrscheinlich ist ein Ja?"
+    ],
+    [
+     18.22,
+     24.5,
+     "Ziehen Sie den Regler. 1 % heißt fast ausgeschlossen, 99 % heißt fast sicher."
+    ],
+    [
+     24.6,
+     28.44,
+     "Mit Minus und Plus stellen Sie den Wert genau ein."
+    ],
+    [
+     28.54,
+     34.32,
+     "Schreiben Sie dazu, warum Sie so schätzen. Ein Satz genügt."
+    ],
+    [
+     34.42,
+     39.73,
+     "Ein privater Kommentar ist nur für Sie sichtbar, zum Beispiel als Notiz."
+    ],
+    [
+     39.83,
+     43.47,
+     "Mit „Absenden“ speichern Sie Ihre Einschätzung."
+    ],
+    [
+     43.57,
+     50.38,
+     "Erst jetzt sehen Sie den Durchschnitt aller Teilnehmer. So legen Sie sich zuerst selbst fest."
+    ],
+    [
+     56.4,
+     61.24,
+     "Hier gibt es vier mögliche Antworten. Verteilen Sie 100 % darauf."
+    ],
+    [
+     61.34,
+     65.52,
+     "„Gleichmäßig verteilen“ gibt Ihnen einen Ausgangspunkt."
+    ],
+    [
+     65.62,
+     72.39,
+     "Dann verschieben Sie die Anteile, bis sie Ihrer Einschätzung entsprechen."
+    ],
+    [
+     72.49,
+     78.37,
+     "Die Summe unter den Reglern muss genau 100 % ergeben. Dann können Sie absenden."
+    ],
+    [
+     87.03,
+     91.48,
+     "Die Seite einer beantworteten Frage zeigt oben den Verlauf."
+    ],
+    [
+     91.58,
+     96.51,
+     "Darunter ändern Sie Ihre Einschätzung, so oft Sie möchten."
+    ],
+    [
+     96.61,
+     101.55,
+     "Schreiben Sie dazu, was Sie umgestimmt hat."
+    ],
+    [
+     101.65,
+     106.56,
+     "„Absenden & Weiter“ speichert und öffnet gleich die nächste Frage."
+    ],
+    [
+     106.66,
+     112.44,
+     "Kennt sich jemand besser aus? Dann geben Sie die Frage an einen Delegierten ab."
+    ],
+    [
+     112.53,
+     118.82,
+     "Er beantwortet diese Frage in Ihrem Namen. Sie können die Zuweisung jederzeit ändern."
+    ]
+   ]
+  },
+  {
+   "datei": "userguide-4-diskutieren",
+   "titel": "Verlauf lesen und mitdiskutieren",
+   "text": "So sehen Sie, was die anderen denken und warum sie so denken.",
+   "sekunden": 123,
+   "untertitel": [
+    [
+     7.27,
+     11.7,
+     "Das Diagramm zeigt, wie sich die Einschätzungen entwickeln."
+    ],
+    [
+     11.8,
+     17.77,
+     "Rot ist Ihre eigene Linie. Grau gestrichelt ist der Durchschnitt aller Teilnehmer."
+    ],
+    [
+     17.87,
+     22.31,
+     "Zeigen Sie auf einen Tag, dann sehen Sie die genauen Werte."
+    ],
+    [
+     22.41,
+     27.39,
+     "Hier wählen Sie den Zeitraum, zum Beispiel die letzten vier Wochen."
+    ],
+    [
+     27.49,
+     31.67,
+     "Ein Klick auf Ihre Gruppe blendet deren Linie dazu ein."
+    ],
+    [
+     31.77,
+     37.26,
+     "Mit dem Regler unter dem Diagramm gehen Sie weiter zurück."
+    ],
+    [
+     44.6,
+     47.97,
+     "Rechts steht der Feed mit den Begründungen."
+    ],
+    [
+     48.07,
+     52.7,
+     "Jeder Beitrag zeigt die neue Einschätzung und den Grund dafür."
+    ],
+    [
+     52.8,
+     60.18,
+     "In manchen Organisationen schätzt auch eine Prognose-KI mit. Sie begründet ihre Werte wie alle anderen."
+    ],
+    [
+     60.28,
+     67.67,
+     "Am Anfang zeigt der Feed nur die letzten 24 Stunden. Über den Filter holen Sie ältere Beiträge dazu."
+    ],
+    [
+     67.77,
+     75.27,
+     "Über das Herz reagieren Sie auf eine Begründung. Der Pfeil bedeutet: Das hat meine Einschätzung geändert."
+    ],
+    [
+     75.37,
+     82.53,
+     "Mit der Sprechblase antworten Sie."
+    ],
+    [
+     82.62,
+     87.26,
+     "Über das Symbol neben dem Namen folgen Sie einer Person."
+    ],
+    [
+     95.9,
+     100.74,
+     "Unter „Community“ stehen alle Diskussionen, geordnet nach Themen."
+    ],
+    [
+     100.84,
+     105.48,
+     "„Following“ zeigt die Beiträge der Personen, denen Sie folgen."
+    ],
+    [
+     105.58,
+     110.16,
+     "Die Glocke meldet, wenn jemand auf Ihren Kommentar antwortet."
+    ],
+    [
+     110.26,
+     118.41,
+     "Fehlt eine wichtige Frage? Über das Plus schlagen Sie eine neue vor."
+    ]
+   ]
+  },
+  {
+   "datei": "userguide-5-punkte",
+   "titel": "Ergebnis und Punkte",
+   "text": "Nach dem Stichtag zeigt sich, wie gut Ihre Einschätzung war.",
+   "sekunden": 85,
+   "untertitel": [
+    [
+     6.33,
+     11.9,
+     "Aufgelöste Fragen finden Sie unter „Community“ im Reiter „Bewertete Fragen“."
+    ],
+    [
+     12.0,
+     18.65,
+     "Diese Frage wurde mit Ja beantwortet. Zuletzt hatten Sie 75 % geschätzt, alle zusammen 52 %."
+    ],
+    [
+     18.75,
+     21.19,
+     "Dafür bekommen Sie 35 Punkte."
+    ],
+    [
+     21.29,
+     28.84,
+     "Beim Roboterpiloten lautete das Ergebnis Nein. Sie hatten Ja auf 62 % geschätzt und verlieren 40 Punkte."
+    ],
+    [
+     29.93,
+     34.63,
+     "Angenommen, das Ergebnis ist Ja. Wer nahe an 100 % lag, bekommt die meisten Punkte."
+    ],
+    [
+     34.83,
+     39.43,
+     "Eine Einschätzung von 50 % bringt in diesem Beispiel keine Punkte."
+    ],
+    [
+     39.63,
+     44.83,
+     "Wer sich sicher war und falsch lag, verliert deutlich mehr, als er gewinnen konnte."
+    ],
+    [
+     53.73,
+     60.11,
+     "Nach der Auflösung bittet die Plattform um Ihr Feedback. Die Einladung kommt per E-Mail."
+    ],
+    [
+     60.21,
+     67.34,
+     "Nennen Sie bis zu drei Fakten, die Sie gern früher gekannt hätten. Dafür gibt es zehn Extrapunkte."
+    ],
+    [
+     68.37,
+     75.07,
+     "In Ihrem Profil steht der Gesamtscore. Er zählt die Punkte aller aufgelösten Fragen zusammen."
+    ],
+    [
+     75.17,
+     80.91,
+     "Darunter sehen Sie, wie viele der offenen Fragen Sie schon beantwortet haben."
+    ]
+   ]
+  },
+  {
+   "datei": "userguide-6-administratoren",
+   "titel": "Für Administratoren",
+   "text": "Teilnehmer einladen, Fragen verteilen und Ergebnisse eintragen.",
+   "sekunden": 121,
+   "untertitel": [
+    [
+     6.53,
+     13.91,
+     "Als Administrator verwalten Sie alles unter „Organisation“: Fragen, Teilnehmer, Gruppen und Vorschläge."
+    ],
+    [
+     14.01,
+     18.85,
+     "Unter „Community“ und „Eingeladen“ laden Sie neue Teilnehmer ein."
+    ],
+    [
+     18.95,
+     24.75,
+     "Fügen Sie die E-Mail-Adressen ein, auch eine ganze Liste auf einmal."
+    ],
+    [
+     24.85,
+     31.5,
+     "Ziehen Sie jede Adresse in die passende Gruppe."
+    ],
+    [
+     31.59,
+     38.67,
+     "Für viele Personen gibt es oben eine Excel-Vorlage. Mit „Speichern“ gehen die Einladungen hinaus."
+    ],
+    [
+     44.73,
+     53.24,
+     "Unter „Sets & Fragen“ sehen Sie, welche Fragen eine Gruppe bekommt. Ein Set ist eine Sammlung von Fragen zu einem Thema."
+    ],
+    [
+     53.34,
+     59.14,
+     "Über den Stift wählen Sie für jede Gruppe die passenden Fragen aus."
+    ],
+    [
+     59.24,
+     63.27,
+     "Eigene Fragen laden Sie mit einer Excel-Vorlage hoch."
+    ],
+    [
+     63.37,
+     67.24,
+     "arq prüft die neuen Fragen und schaltet sie frei."
+    ],
+    [
+     74.2,
+     79.58,
+     "Unter „Vorschläge“ lesen Sie, welche Fragen sich die Teilnehmer wünschen."
+    ],
+    [
+     79.67,
+     90.48,
+     "Unter „Community“ schreiben Sie allen Teilnehmern oder einzelnen Gruppen."
+    ],
+    [
+     90.8,
+     96.58,
+     "Steht das Ergebnis einer Frage fest, tragen Sie es unter „Fragenbewertung“ ein."
+    ],
+    [
+     96.68,
+     102.79,
+     "Wählen Sie Ja oder Nein. Die Plattform berechnet daraus die Punkte aller Teilnehmer."
+    ],
+    [
+     102.89,
+     108.57,
+     "Mit diesem Häkchen bitten Sie die Teilnehmer nach der Auflösung um Feedback."
+    ],
+    [
+     108.97,
+     116.88,
+     "Logo, Farben und die Wochentage der Übersichtsmail ändern Sie in den Organisationsdetails."
+    ]
+   ]
+  }
+ ]
+}

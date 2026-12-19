@@ -11287,14 +11287,6 @@
     {
      "link": "Entry",
      "id": "2KRpM7hVzA8RfoT4alvbSx"
-    },
-    {
-     "link": "Entry",
-     "id": "2ieda3UZcP6wmUviHEIr3R"
-    },
-    {
-     "link": "Entry",
-     "id": "3kLULvIvQULi8QTuqfH1CU"
     }
    ]
   }
@@ -13654,6 +13646,127 @@
    },
    "withIndex": false,
    "colorPalette": "light-200"
+  }
+ },
+ "testzugang30Tage": {
+  "type": "modal",
+  "fields": {
+   "internalName": "Testzugang 30 Tage · E-Mail an kontakt@",
+   "bodyText": {
+    "nodeType": "document",
+    "data": {},
+    "content": [
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "Testen Sie unsere Prognoseplattform kostenlos an Ihrem eigenen Thema. Für den Zugang brauchen wir drei Angaben:",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     },
+     {
+      "nodeType": "unordered-list",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "value": "Kontaktperson",
+            "marks": [],
+            "data": {}
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "value": "Anzahl Nutzer",
+            "marks": [],
+            "data": {}
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "nodeType": "list-item",
+        "data": {},
+        "content": [
+         {
+          "nodeType": "paragraph",
+          "data": {},
+          "content": [
+           {
+            "nodeType": "text",
+            "value": "Anwendungsidee",
+            "marks": [],
+            "data": {}
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nodeType": "paragraph",
+      "data": {},
+      "content": [
+       {
+        "nodeType": "text",
+        "value": "",
+        "marks": [],
+        "data": {}
+       },
+       {
+        "nodeType": "hyperlink",
+        "data": {
+         "uri": "mailto:kontakt@arqdecisions.com?subject=Testzugang%20f%C3%BCr%2030%20Tage&body=Wir%20m%C3%B6chten%20die%20Prognoseplattform%2030%20Tage%20lang%20testen.%0D%0A%0D%0AKontaktperson%3A%20%0D%0AAnzahl%20Nutzer%3A%20%0D%0AAnwendungsidee%3A%20%0D%0A"
+        },
+        "content": [
+         {
+          "nodeType": "text",
+          "value": "Testzugang per E-Mail anfragen",
+          "marks": [
+           {
+            "type": "bold"
+           }
+          ],
+          "data": {}
+         }
+        ]
+       },
+       {
+        "nodeType": "text",
+        "value": " · kontakt@arqdecisions.com",
+        "marks": [],
+        "data": {}
+       }
+      ]
+     }
+    ]
+   },
+   "title": "30 Tage Testzugang"
   }
  }
 }

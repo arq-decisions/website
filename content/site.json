@@ -6,6 +6,25 @@
     "text": "30 Minuten für Ihr Zukunftsthema",
     "modal": "4F1FbyiAGXibmsmVVnj5Tj"
   },
+  "nav_tools": [
+    {
+      "text": "Testzugang",
+      "modal": "testzugang30Tage"
+    },
+    {
+      "text": "Plattform",
+      "items": [
+        {
+          "text": "Login",
+          "href": "https://app.arqdecisions.com/"
+        },
+        {
+          "text": "Userguide",
+          "slug": "help"
+        }
+      ]
+    }
+  ],
   "case_slugs": [
     "regionale-wertschoepfung",
     "automatisierungsradar",
@@ -25,7 +44,9 @@
       "crumb": "Datenschutzerklärung"
     },
     "help": {
-      "title": "Plattform-Anleitung | arq decisions"
+      "title": "Userguide: die Prognoseplattform in sechs Videos | arq decisions",
+      "description": "Anmelden, Fragen finden, Einschätzung abgeben, mitdiskutieren, Punkte verstehen: die Prognoseplattform von arq decisions in sechs kurzen Videos.",
+      "crumb": "Userguide"
     },
     "perspektiv": {
       "title": "Perspektiv: Zukunftsszenarien in zwei Wochen | arq decisions",

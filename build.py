@@ -349,10 +349,35 @@ def hero(eid, pid, slug):
             f'<div class="hero-art" aria-hidden="true">{HERO_ART}</div></div></section>')
 
 
+def userguide():
+    """Videos des Userguides: Player, Liste und Texte zum Nachlesen (content/userguide.json, static/userguide/)."""
+    g = json.loads((ROOT / "content/userguide.json").read_text(encoding="utf-8"))
+    liste, texte = "", ""
+    for i, v in enumerate(g["videos"], 1):
+        pfad = f"static/userguide/{v['datei']}"
+        zeit = f"{v['sekunden'] // 60}:{v['sekunden'] % 60:02d}"
+        liste += (f'<li><a href="{pfad}.mp4?v={VERSION}" data-video="{i}" data-poster="{pfad}.jpg?v={VERSION}" data-text="{esc(v["text"])}"'
+                  f'{" aria-current=true" if i == 1 else ""}><span class="vg-nr">{i}</span><span class="vg-name">{esc(v["titel"])}</span>'
+                  f'<span class="vg-zeit">{zeit}</span></a></li>')
+        saetze = "".join(f'<li data-von="{a}" data-bis="{b}">{esc(s)}</li>' for a, b, s in v["untertitel"])
+        texte += (f'<details class="vg-texte" data-video="{i}"{"" if i == 1 else " hidden"}><summary>Erklärungen zum Nachlesen</summary>'
+                  f"<ol>{saetze}</ol></details>")
+    e = g["videos"][0]
+    pfad = f"static/userguide/{e['datei']}"
+    return (f'<section class="sec vg" id="videos"><div class="wrap"><h2 class="sec-title">{esc(g["ueberschrift"])}</h2>'
+            f'<div class="vg-grid" data-userguide><div class="vg-main">'
+            f'<div class="vg-buehne"><video controls playsinline preload="none" width="1920" height="1080" poster="{pfad}.jpg?v={VERSION}" '
+            f'src="{pfad}.mp4?v={VERSION}" aria-label="{esc(e["titel"])}"></video>'
+            f'<button type="button" class="vg-play" aria-label="Video starten" hidden></button></div>'
+            f'<p class="vg-satz" aria-hidden="true"></p><h3 class="vg-titel">{esc(e["titel"])}</h3><p class="vg-text">{esc(e["text"])}</p>{texte}</div>'
+            f'<ol class="vg-liste">{liste}</ol></div></div></section>')
+
+
 # ---------------------------------------------------------------- Navigation und Fuß
 NAV = next(e for e in E.values() if e["type"] == "navigationMenu")["fields"]
 FOOT = next(e for e in E.values() if e["type"] == "footer")["fields"]
 NAV_CTA = SITE["nav_cta"]
+NAV_TOOLS = SITE.get("nav_tools", [])  # Testzugang und Plattform (Login, Userguide), links neben dem Button
 
 
 def nav(pid):
@@ -376,15 +401,32 @@ def nav(pid):
             cur = " aria-current=page" if (tp == pid and not ts) else ""
             items.append(f'<li><a class="nav-link" href="{esc(href)}"{cur}>{name}</a></li>')
     MODALS_USED.add(NAV_CTA["modal"])
+    tools = ""
+    for x in NAV_TOOLS:
+        if x.get("modal"):
+            MODALS_USED.add(x["modal"])
+            tools += f'<li><button type="button" class="nav-link" data-modal="m-{x["modal"]}">{esc(x["text"])}</button></li>'
+        elif x.get("items"):
+            sub, active = "", ""
+            for y in x["items"]:
+                here = y.get("slug") is not None and y["slug"] == SLUG.get(pid)
+                active = " is-active" if here else active
+                sub += (f'<li><a href="{esc(y.get("href") or y["slug"])}"{" aria-current=page" if here else ""}>'
+                        f'{esc(y["text"])}</a></li>')
+            tools += (f'<li class="has-sub{active}"><button type="button" class="nav-link" aria-expanded="false">'
+                      f'{esc(x["text"])}<span class="caret" aria-hidden="true"></span></button><ul class="sub">{sub}</ul></li>')
+        else:
+            tools += f'<li><a class="nav-link" href="{esc(x["href"])}">{esc(x["text"])}</a></li>'
+    if tools:
+        tools = f'\n      <ul class="nav-list nav-tools" aria-label="Plattform">{tools}</ul>'
     return f"""<header class="site-header" id="top">
   <div class="wrap header-inner">
     <a class="brand" href="./" aria-label="arq decisions – Startseite">
       <img class="logo logo--white" src="static/img/logo_arq_weiss.png" alt="arq decisions" width="160" height="80">
       <img class="logo logo--color" src="static/img/logo_arq.png" alt="" width="160" height="80" aria-hidden="true">
     </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span><span class="sr">Menü</span></button>
     <nav id="nav" class="nav" aria-label="Hauptmenü">
-      <ul class="nav-list">{"".join(items)}</ul>
+      <ul class="nav-list">{"".join(items)}</ul>{tools}
       <button type="button" class="btn btn--contained btn--nav" data-modal="m-{NAV_CTA['modal']}">{esc(NAV_CTA['text'])}</button>
     </nav>
   </div>
@@ -532,6 +574,8 @@ def build_page(pid):
     nav_html = nav(pid)
     hero_html = hero(hero_id, pid, slug) if hero_id else ""
     sections = "".join(section(s["id"], pid, i) for i, s in enumerate(p.get("pageContent") or []) if s["id"] in E)
+    if slug == "help":
+        sections = userguide() + sections
     foot = footer(pid)
     if slug == "home":
         org = {k: v for k, v in SITE["jsonld"].items() if k != "@context"}
@@ -621,6 +665,23 @@ def serve(port=8000):
     import functools
 
     class H(http.server.SimpleHTTPRequestHandler):
+        def do_GET(self):
+            """Dateiausschnitte wie bei GitHub Pages, sonst springt ein Video in der Vorschau immer an den Anfang."""
+            m = re.match(r"bytes=(\d+)-(\d*)$", self.headers.get("Range", ""))
+            p = Path(self.translate_path(self.path))
+            if not m or not p.is_file():
+                return super().do_GET()
+            n = p.stat().st_size
+            von, bis = int(m[1]), min(int(m[2] or n - 1), n - 1)
+            self.send_response(206)
+            self.send_header("Content-Type", self.guess_type(str(p)))
+            self.send_header("Content-Range", f"bytes {von}-{bis}/{n}")
+            self.send_header("Content-Length", str(bis - von + 1))
+            self.end_headers()
+            with open(p, "rb") as f:
+                f.seek(von)
+                self.wfile.write(f.read(bis - von + 1))
+
         def send_head(self):
             path = self.translate_path(self.path)
             p = Path(path)

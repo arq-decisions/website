@@ -16,7 +16,8 @@ leiten weiter.
 |---|---|
 | `content/entries.json` | Texte und Struktur aller Seiten (veröffentlichte Contentful-Einträge, Locale de-DE) |
 | `content/assets.json` | Bilder: Datei, Titel, Beschreibung, Größe |
-| `content/site.json` | Seitentitel, Beschreibungen, Weiterleitungen alter Adressen, Navigation-Button, Domain |
+| `content/site.json` | Seitentitel, Beschreibungen, Weiterleitungen alter Adressen, Navigation-Button, Testzugang und Plattform (`nav_tools`), Domain |
+| `content/userguide.json`, `static/userguide/` | Userguide (`/help`): Titel, Längen und Untertitel der Videos, dazu Videos und Standbilder. Erzeugt vom Aufnahmeskript, das nicht in diesem Repo liegt |
 | `content/robots.txt` | Regeln für Crawler: Suchmaschinen, KI-Suche und Linkvorschauen erlaubt, alle anderen ausgeschlossen (bewilligt 24.11.2026) |
 | `static/` | CSS, JavaScript, Schriften, Bilder |
 | `build.py` | baut die Seiten nach `docs/` |
