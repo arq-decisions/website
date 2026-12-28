@@ -39,6 +39,7 @@
       "description": "Wir übersetzen strategische Themen in überprüfbare Prognosefragen. Ihre Fachleute und eine KI schätzen sie ein. So sehen Sie früher, was sich abzeichnet."
     },
     "privacy": {
+      "noindex": true,
       "title": "Datenschutzerklärung | arq decisions",
       "description": "Datenschutzerklärung der arq decisions GmbH, Hamburg.",
       "crumb": "Datenschutzerklärung"
